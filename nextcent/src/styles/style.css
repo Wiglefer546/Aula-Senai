@@ -41,6 +41,20 @@ header {
   cursor: pointer;
 }
 
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.menu-toggle span {
+  width: 30px;
+  height: 3px;
+  border-radius: 2px;
+  background-color: black;
+}
+
 .btn-header {
   gap: 14px;
   padding: 22px 0px;
@@ -295,6 +309,7 @@ h1 {
 .caring-marketing h2 {
   font-weight: var(--font-headline-2-weight);
 }
+
 .caring-marketing-container {
   display: flex;
   justify-content: center;
@@ -388,7 +403,7 @@ h1 {
 
 .footer-links {
   display: flex;
-  gap: 90px;
+  gap: 60px;
 }
 
 .footer-company {
@@ -410,6 +425,7 @@ h1 {
   flex-direction: column;
   gap: 12px;
 }
+
 .email-container {
   display: flex;
   align-items: center;
@@ -423,3 +439,161 @@ h1 {
 .email-container input {
   background: transparent;
 }
+
+@media (width:884px) {
+  .menu-toggle {
+    display: flex;
+  }
+
+  .nav-header,
+  .btn-header {
+    display: none;
+  }
+
+  main {
+    gap: 5 0px;
+  }
+
+  h1 {
+    font-size: 50px;
+  }
+
+  .content-lessons {
+    width: 400px;
+  }
+
+  .pixelgrade {
+    gap: 10px;
+  }
+
+  .pixelgrade-content {
+    width: 500px;
+  }
+
+  .helping-local {
+    gap: 50px;
+
+  }
+
+  .helping-statistic {
+    gap: 20px;
+  }
+
+  .how-design {
+    gap: 10px;
+  }
+
+  .how-design-container h2,
+  .how-design-container p {
+    width: 500px;
+  }
+
+  .customer {
+    gap: 10px;
+  }
+
+  .customer-content {
+    flex-direction: column;
+  }
+
+  .caring-marketing-container {
+    scale: 0.8;
+
+  }
+
+  .footer {
+    gap: 40px;
+  }
+
+  .footer-information{
+    margin-right: 0px;
+  }
+
+  .cards-container {
+    gap: 10px;
+    scale: 0.9px;
+  }
+
+  .customer {
+    flex-direction: column;
+  }
+
+
+@media (width:480px){
+  .menu-toggle 
+    display: flex;
+  }
+
+  .nav-header,
+  .btn-header {
+    display: none;
+  }
+
+  main {
+    gap: 5 0px;
+  }
+  
+  h1 {
+    font-size: 50px;
+    flex-direction: column;
+  }
+
+  .content-lessons {
+    width: 400px;
+  }
+
+  .pixelgrade {
+    gap: 10px;
+  }
+
+  .pixelgrade-content {
+    width: 500px;
+  }
+
+  .helping-local {
+    gap: 50px;
+
+  }
+
+  .helping-statistic {
+    gap: 20px;
+  }
+
+  .how-design {
+    gap: 10px;
+  }
+
+  .how-design-container h2,
+  .how-design-container p {
+    width: 500px;
+  }
+
+  .customer {
+    gap: 10px;
+  }
+
+  .customer-content {
+    flex-direction: column;
+  }
+
+  .caring-marketing-container {
+    scale: 0.8;
+
+  }
+
+  .footer {
+    gap: 40px;
+  }
+
+  .footer-information{
+    margin-right: 0px;
+  }
+
+  .cards-container {
+    gap: 10px;
+    scale: 0.9px;
+  }
+
+  .customer {
+    flex-direction: column;
+  }
